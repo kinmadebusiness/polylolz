@@ -1,0 +1,15 @@
+{
+  "name": "polylolz-demo-mcp",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node server.mjs",
+    "stdio": "node server.mjs --stdio",
+    "test": "node --test check.mjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "1.32.1",
+    "zod": "4.6.6"
+  }
+}
